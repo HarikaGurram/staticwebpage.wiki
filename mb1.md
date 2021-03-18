@@ -1,4 +1,4 @@
-# MobileICP1: Developing simple login applications for Android
+# Developing simple login applications for Android
 # Name:
 Harika Gurram
 
